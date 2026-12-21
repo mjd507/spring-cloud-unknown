@@ -34,7 +34,7 @@ subprojects {
 
     dependencyManagement {
         imports {
-            mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.0")
+            mavenBom("org.springframework.cloud:spring-cloud-dependencies:2026.0.1")
         }
     }
 
